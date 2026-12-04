@@ -26,6 +26,12 @@ export const auth = betterAuth({
   database: mongodbAdapter(db, {
     client: client,
   }),
+  /*  session: {
+    cookieCache: {
+      enabled: true,
+      maxAge: 60 * 60, // caching for 60 seconds
+    },
+  }, */
   //authentication method
   emailAndPassword: {
     enabled: true,

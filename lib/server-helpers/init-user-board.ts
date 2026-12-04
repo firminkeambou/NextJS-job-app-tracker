@@ -15,13 +15,13 @@ export async function initializeUserBoard(userId: string) {
   try {
     await connectDB();
     //check if board already exists
-    const existingBoard = await Board.findOne({ userId, name: 'John Hunt' });
+    const existingBoard = await Board.findOne({ userId, name: 'Job Hunt' });
     if (existingBoard) {
       return existingBoard;
     }
     // create the board
     const board = await Board.create({
-      name: 'John Hunt',
+      name: 'Job Hunt',
       userId,
       columns: [],
     });
